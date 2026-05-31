@@ -1,0 +1,10 @@
+{
+  "name": "config-hotswap-nodejs-example",
+  "version": "1.0.0",
+  "description": "Node.js SDK example for Config Hotswap",
+  "main": "example.js",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "ws": "^8.14.0"
+  }
+}
